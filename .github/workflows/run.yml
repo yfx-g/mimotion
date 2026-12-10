@@ -2,7 +2,7 @@ name: 刷步数
 
 on:
   schedule:
-    - cron: '53 LICENSE * * *'
+    - cron: '4 20,22,6 * * *'
   workflow_dispatch:
 
 jobs:
