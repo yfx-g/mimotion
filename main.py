@@ -30,7 +30,10 @@ def get_min_max_by_time(hour=None, minute=None):
     time_rate = min((hour * 60 + minute) / (22 * 60), 1)
     min_step = get_int_value_default(config, 'MIN_STEP', 18000)
     max_step = get_int_value_default(config, 'MAX_STEP', 25000)
-    return int(time_rate * min_step), int(time_rate * max_step)
+    print(f"配置文件设置默认的最小步数为:{min_step}，配置文件设置默认的最大步数为:{max_step}")
+    print(f"取消线性步数，直接使用默认值{min_step}~{max_step}，如何默认值不为18000~25000，，直接设置为18000~25000")
+    return int(min_step), int(max_step)
+    # return int(time_rate * min_step), int(time_rate * max_step)
 
 
 # 虚拟ip地址
